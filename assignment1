@@ -1,0 +1,47 @@
+Assignment 1: Temperature Converter
+Aim: Convert Celsius to Fahrenheit and Fahrenheit to Celsius using functions.
+
+Formula:
+- Celsius to Fahrenheit: \(F = \frac{9}{5}C + 32\)
+- Fahrenheit to Celsius: \(C = \frac{5}{9}(F - 32)\)
+def celsius_to_fahrenheit(c):    return (c * 9/5) + 32def fahrenheit_to_celsius(f):    return (f - 32) * 5/9print("1. Celsius to Fahrenheit")print("2. Fahrenheit to Celsius")choice = int(input("Enter your choice: "))if choice == 1:    c = float(input("Enter temperature in Celsius: "))    print("Temperature in Fahrenheit:", celsius_to_fahrenheit(c))elif choice == 2:    f = float(input("Enter temperature in Fahrenheit: "))    print("Temperature in Celsius:", fahrenheit_to_celsius(f))else:    print("Invalid choice!")
+
+
+Sample output:
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+Enter your choice: 1
+Enter temperature in Celsius: 37
+Temperature in Fahrenheit: 98.6
+
+
+Assignment 2: Student Grade Calculator
+Aim: Accept marks, calculate the average, and assign a grade.
+
+Assumed grading system:
+- 90 and above: A
+- 80–89: B
+- 70–79: C
+- 60–69: D
+- Below 60: F
+def calculate_average(marks):    return sum(marks) / len(marks)def calculate_grade(avg):    if avg >= 90:        return "A"    elif avg >= 80:        return "B"    elif avg >= 70:        return "C"    elif avg >= 60:        return "D"    else:        return "F"n = int(input("Enter number of subjects: "))marks = []for i in range(n):    mark = float(input("Enter mark: "))    marks.append(mark)average = calculate_average(marks)grade = calculate_grade(average)print("Average Marks:", round(average, 2))print("Grade:", grade)
+
+
+Sample output:
+Enter number of subjects: 3
+Enter mark: 85
+Enter mark: 90
+Enter mark: 80
+Average Marks: 85.0
+Grade: B
+
+
+Assignment 3: Even/Odd and Prime Number Checker
+Aim: Check whether a number is even or odd and whether it is prime.
+def check_even_odd(n):    if n % 2 == 0:        print(n, "is Even")    else:        print(n, "is Odd")def check_prime(n):    if n < 2:        return False    for i in range(2, int(n ** 0.5) + 1):        if n % i == 0:            return False    return Truenum = int(input("Enter a number: "))check_even_odd(num)if check_prime(num):    print(num, "is a Prime number")else:    print(num, "is not a Prime number")
+
+
+Sample output:
+Enter a number: 7
+7 is Odd
+7 is a Prime number
